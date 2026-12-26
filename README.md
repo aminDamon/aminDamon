@@ -114,17 +114,6 @@ Next.js authentication frontend with JWT auth, email verification and Jalali dat
 </tr>
 </table>
 
-## 📊 GitHub stats
-
-<div align="center">
-
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aminDamon&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 <div align="center">
 <sub>📧 Open to remote work, contracts and full-time roles — <a href="mailto:amin.liver82@gmail.com">amin.liver82@gmail.com</a></sub>
 </div>
