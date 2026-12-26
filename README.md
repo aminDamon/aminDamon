@@ -7,6 +7,8 @@ I build web applications, run them in production, and develop software for netwo
 </p>
 
 <p>
+  <a href="https://amin-hadi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff5a1f?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/amin-hadi-1222a224b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
   <a href="mailto:amin.liver82@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/aminDamon"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/📍-Iran-informational?style=for-the-badge" />
@@ -24,7 +26,7 @@ My work spans the interfaces people use and the systems behind them.
 - 🏫 At **Rasta Novin Raya**, I built front-end tools for schools — **Ghalam**, **Final**, and **Namad** — as part of Iran's Ministry of Education software.
 - 🛡️ At **Safenet**, I developed network security software, including a vulnerability scanner for identifying weaknesses in networks.
 - 🏋️ On **[Tanab](https://tanab.app)**, I combine full-stack development (Next.js + Django) with production deployment and technical SEO.
-- 🤖 I'm also building **Damonix**, a desktop app that orchestrates nine AI coding agents over a single codebase.
+- 🚀 I'm also building **[Hamlancer](https://hamlancer.ir)**, a Persian marketplace for AI services, and **[Damonix](https://github.com/aminDamon/damonix)**, an open-source desktop app that runs a team of AI agents on your codebase.
 
 ## 🛠️ Tech stack
 
@@ -59,7 +61,9 @@ My work spans the interfaces people use and the systems behind them.
 
 <table>
 <tr><th>Company</th><th>Role</th><th>Period</th></tr>
-<tr><td><b>Safenet</b></td><td>Security Specialist & Software Developer</td><td>2024 – 2026</td></tr>
+<tr><td><b>Hamlancer</b></td><td>Founder & Developer</td><td>2026 – Present</td></tr>
+<tr><td><b>Freelance</b></td><td>Full-stack JavaScript Developer</td><td>2020 – Present</td></tr>
+<tr><td><b>Safenet</b></td><td>Security Specialist & Software Developer</td><td>2025 – 2026</td></tr>
 <tr><td><b>Rasta Novin Raya</b></td><td>Front-End Developer</td><td>2023 – 2024</td></tr>
 </table>
 
@@ -69,14 +73,28 @@ My work spans the interfaces people use and the systems behind them.
 <tr>
   <td width="50%">
 
+**[🤖 Damonix](https://github.com/aminDamon/damonix)**
+Open-source Windows app that runs a team of AI agents on your codebase, with a read-only reviewer on every change. Works with your own Claude Code or Codex account.
+
+  </td>
+  <td width="50%">
+
 **[🏋️ Tanab](https://tanab.app)**
-Fitness coaching platform — coaches build workout plans, athletes follow them on web or Android. Next.js + Django, full production deployment and technical SEO.
+Fitness coaching platform: coaches build workout plans, athletes follow them on web or Android. Next.js + Django, production deployment and technical SEO.
+
+  </td>
+</tr>
+<tr>
+  <td width="50%">
+
+**[🤝 Hamlancer](https://hamlancer.ir)**
+Persian marketplace for AI services, with live collaboration, private file delivery and approval. Next.js, NestJS, PostgreSQL.
 
   </td>
   <td width="50%">
 
 **[🔎 PortaGo-Scanner](https://github.com/aminDamon/PortaGo-Scanner)**
-Blazing-fast, interactive TCP/UDP port scanner & network auditing tool in Go — OS fingerprinting, risk classification, SIEM-ready exports.
+Interactive TCP/UDP port scanner and network auditing tool in Go, with OS fingerprinting, risk classification and SIEM-ready exports.
 
   </td>
 </tr>
@@ -84,13 +102,13 @@ Blazing-fast, interactive TCP/UDP port scanner & network auditing tool in Go —
   <td width="50%">
 
 **[📱 React-iOS-Sim](https://github.com/aminDamon/React-iOS-Sim)**
-The missing iOS Simulator for Windows & Linux — test PWAs, debug Safe Areas, simulate touch events without a Mac.
+An iOS simulator for Windows and Linux: test PWAs, debug Safe Areas and simulate touch events without a Mac.
 
   </td>
   <td width="50%">
 
-**[🔐 auth-front](https://github.com/aminDamon/auth-front) / [auth-back](https://github.com/aminDamon/auth-back)**
-Full-stack authentication system — Next.js frontend + Node/Express API, JWT, PostgreSQL, email verification.
+**[🔐 auth-front](https://github.com/aminDamon/auth-front)**
+Next.js authentication frontend with JWT auth, email verification and Jalali date support.
 
   </td>
 </tr>
@@ -100,8 +118,6 @@ Full-stack authentication system — Next.js frontend + Node/Express API, JWT, P
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aminDamon&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aminDamon&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=aminDamon&theme=tokyonight&hide_border=true" />
 
